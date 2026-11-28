@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://codeforces.com/profile/maybephucc](https://codeforces.com/profile/xraynogod)"><img src="https://img.shields.io/badge/Codeforces-maybephucc-1f8bcb?style=for-the-badge&logo=codeforces"></a>
+  <a href="https://codeforces.com/profile/xraynogod"><img src="https://img.shields.io/badge/Codeforces-xraynogod-1f8bcb?style=for-the-badge&logo=codeforces"></a>
   <img src="https://img.shields.io/badge/THPT_Bà_Rịa-FF0000?style=for-the-badge">
   <img src="https://img.shields.io/badge/Team-Apex_Nexus-8A2BE2?style=for-the-badge">
 </p>
